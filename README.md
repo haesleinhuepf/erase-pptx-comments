@@ -1,11 +1,11 @@
 # Erase PowerPoint Comments
 
-A Python script to recursively remove all comments from PowerPoint (.pptx) files in a directory.
+A Python script to recursively remove all comments / speaker notes from PowerPoint (.pptx) files in a directory.
 
 ## Features
 
 - Recursively scans directories for .pptx files
-- Removes all comments from all slides
+- Removes all comments / speaker notes from all slides
 - Saves files back with the same name
 - Simple command-line interface
 
